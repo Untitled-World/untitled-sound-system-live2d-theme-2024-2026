@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-sound-system-live2d-theme-2024-2026",
+  "kind": "sound_system_live2d",
+  "mode": "child",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-sound-system-live2d-theme-2024-2026/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-sound-system-live2d-theme-2024-2026/",
+  "status": "planned"
+}
